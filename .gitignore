@@ -1,0 +1,19 @@
+# Dati personali generati dal programma
+rubrica.json
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Ambienti virtuali
+.venv/
+venv/
+env/
+
+# PyCharm e VS Code
+.idea/
+.vscode/
+
+# File di sistema
+.DS_Store
+Thumbs.db
